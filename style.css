@@ -139,7 +139,14 @@ body {
 }
 
 .progress-bg {
-    height: 7p#explanation {
+    height: 7px;
+    background: #294238;
+    border-radius: 20px;
+    margin-top: 12px;
+    overflow: hidden;
+}
+
+#explanation {
     background: #19392B;
     border: 1px solid #B7E36A;
     border-radius: 12px;
@@ -151,12 +158,8 @@ body {
 
 #explanation strong {
     color: #B7E36A;
-}x;
-    background: #294238;
-    border-radius: 20px;
-    margin-top: 12px;
-    overflow: hidden;
 }
+
 
 #progress {
     height: 100%;
